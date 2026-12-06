@@ -78,3 +78,4 @@ The objective of this laboratory is to build an isolated, multi-tier adversarial
 3. **Phase 3: DNS Exfiltration Detection, Attribution & Containment**
    * [08 - Real-Time DNS Exfiltration Detection](Evidence/08-DNS-Exfiltration/README.md): Suricata `tmpfs` EVE tap, two-stage entropy/length sieve, OpenRouter LLM arbitration, and dynamic Unbound sinkholing.
    * [09 - Attribution & Dynamic Host Containment](Evidence/09-DNS-Exfiltration-Containment/README.md): Resolving the AD DNS forwarder blind spot via KQL/`dns.log` correlation and automated L3 host isolation with `pfctl`.
+   * [10 - Gemini Decisions API Arbitration](Evidence/10-DNS-Exfiltration-Gemini-Decision/README.md): Zero-output-token `gemini-decision-1` arbitration replacing OpenRouter with calibrated `noul` scoring and `0.0.0.0` sinkhole auditing.

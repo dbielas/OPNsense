@@ -1,0 +1,5 @@
+[root@OPNsense ~]# unbound-control list_local_data | grep -E '127\.0\.0\.1|0\.0\.0\.0'
+use-application-dns.net.	3600	IN	A	127.0.0.1
+localhost.internal.	3600	IN	A	127.0.0.1
+intruder.internal.	3600	IN	A	0.0.0.0
+localhost.	10800	IN	A	127.0.0.1

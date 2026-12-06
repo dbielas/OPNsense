@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-06T22:26:13.599778+00:00",
+  "action": "SIMULATED_SINKHOLE",
+  "client_ip": "192.168.20.75",
+  "apex_domain": "intruder.internal",
+  "trigger_qname": "Q09ORklERU5USUFMCSBWVJPTEw.intruder.internal",
+  "rrtype": "A",
+  "trigger_label": "Q09ORklERU5USUFMCSBWVJPTEw",
+  "heuristics": {
+    "label_length": 26,
+    "shannon_entropy": 4.2868
+  },
+  "arbiter": {
+    "mode": "dry_run",
+    "model": "gemini-decision-1",
+    "decision": "is_dns_exfil",
+    "probability": 0.88
+  },
+  "containment": {
+    "mechanism": "unbound-control local_zone redirect",
+    "sinkhole_target": "0.0.0.0"
+  }
+}
+{
+  "timestamp": "2026-12-06T22:41:37.837395+00:00",
+  "action": "SINKHOLE_APPLIED",
+  "client_ip": "192.168.20.75",
+  "apex_domain": "intruder.internal",
+  "trigger_qname": "Q09ORklERU5USUFMCSBWVJPTEw.intruder.internal",
+  "rrtype": "AAAA",
+  "trigger_label": "Q09ORklERU5USUFMCSBWVJPTEw",
+  "heuristics": {
+    "label_length": 26,
+    "shannon_entropy": 4.2868
+  },
+  "arbiter": {
+    "mode": "gemini_decisions_api",
+    "model": "gemini-decision-1",
+    "decision": "is_dns_exfil",
+    "probability": 0.9584574697973524
+  },
+  "containment": {
+    "mechanism": "unbound-control local_zone redirect",
+    "sinkhole_target": "0.0.0.0"
+  }
+}
